@@ -2,6 +2,12 @@
 
 A clean, rock-solid Android home launcher blending **Classic Macintosh** geometry (hairline menu bar, crisp `1.5dp` warm-ink borders, offset shadows, pinstriped WindowShade frames, desktop folders) with **Studio Ghibli** frosted rice-paper warmth and seamless **modern Android** adaptive icons.
 
+## Screenshots
+
+| Home & Bottom App Tray | Bottom Find App Drawer | Framed Widgets & Classic Folder | Ghibli Wallpapers & Icon Styles |
+| :---: | :---: | :---: | :---: |
+| ![Home Screen](docs/screenshots/01_home_sky_meadow.png) | ![Applications Drawer](docs/screenshots/02_find_app_drawer.png) | ![Widgets and Folder](docs/screenshots/03_widgets_and_folder.png) | ![Wallpapers and Icon Styles](docs/screenshots/04_wallpapers_and_styles.png) |
+
 ## Highlights
 
 - **Bottom-Anchored App Tray & Find Drawer**: Floating frosted rice-paper dock (up to 5 pinned apps) paired with an integrated Classic Mac `"Find apps…"` search & All Apps drawer right in your thumb zone.
