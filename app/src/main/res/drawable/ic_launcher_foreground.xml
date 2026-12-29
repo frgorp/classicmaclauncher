@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Classic Mac drop shadow -->
+    <path
+        android:fillColor="#2B2823"
+        android:pathData="M34,35h46a4,4 0 0,1 4,4v36a4,4 0 0,1 -4,4H34a4,4 0 0,1 -4,-4V39a4,4 0 0,1 4,-4z" />
+    <!-- Classic Mac window frame -->
+    <path
+        android:fillColor="#FDFAF2"
+        android:strokeColor="#2B2823"
+        android:strokeWidth="2.8"
+        android:pathData="M30,31h46a4,4 0 0,1 4,4v36a4,4 0 0,1 -4,4H30a4,4 0 0,1 -4,-4V35a4,4 0 0,1 4,-4z" />
+    <!-- Title bar divider -->
+    <path
+        android:strokeColor="#2B2823"
+        android:strokeWidth="2.2"
+        android:pathData="M26,41h54" />
+    <!-- Close dot -->
+    <path
+        android:fillColor="#6A9E5A"
+        android:strokeColor="#2B2823"
+        android:strokeWidth="1.5"
+        android:pathData="M33,36m-2.5,0a2.5,2.5 0 1,0 5,0a2.5,2.5 0 1,0 -5,0" />
+    <!-- Pinstripes -->
+    <path
+        android:strokeColor="#2B2823"
+        android:strokeWidth="1.4"
+        android:pathData="M41,34.2h31M41,37.8h31" />
+    <!-- Botanical leaf emblem inside screen -->
+    <path
+        android:fillColor="#6A9E5A"
+        android:strokeColor="#2B2823"
+        android:strokeWidth="2"
+        android:pathData="M53,48C63,48 67,56 64,64C60,70 48,70 44,64C41,57 45,48 53,48z" />
+    <path
+        android:strokeColor="#FDFAF2"
+        android:strokeWidth="1.8"
+        android:strokeLineCap="round"
+        android:pathData="M53,51L53,67M53,58L58,54M53,61L48,57" />
+</vector>
